@@ -81,6 +81,8 @@ are on http://localhost:8080, the API reference at http://localhost:8080/api/doc
 | `ALERTS_GROUP_INTERVAL_SECONDS` | `300` | Tell of a change to a group at most this often |
 | `ALERTS_RESOLVE_TIMEOUT_SECONDS` | `300` | An alert without an end resolves this long after it was last sent |
 | `OPENASY_PRODUCTS` | | The install's other OpenAsy products, for the product switcher |
+| `OPENASY_BACKUP_DIR` | `backups/` next to the database | Where the encrypted copies of the database go, one a day and one before each upgrade. Better on another disk; [how to restore one](https://github.com/openasy/auth#backups) |
+| `OPENASY_BACKUP_KEEP` | `7,4,12` | How many daily, weekly and monthly copies to keep, or `off` |
 | `ALERTS_SECRETS_KEY_FILE` | `/run/secrets/openasy-kek` | 32-byte key-encryption key |
 | `ALERTS_DB` | `/data/alerts.db` | SQLite file (WAL), on the `/data` volume |
 | `ALERTS_RETENTION_DAYS` | `90` | Notifications and ended silences older than this are deleted |
